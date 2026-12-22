@@ -1,4 +1,4 @@
- cd ~/Git-Hub_repository/Yuto-San-profile/design-referr 
+ cd ~/Git-Hub_repository/Yuto-San-profile
 git add .
 git commit -m "Update 変更内容"
 git push -u origin feature/Yuto
